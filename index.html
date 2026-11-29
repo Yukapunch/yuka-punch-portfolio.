@@ -40,6 +40,11 @@ header{position:absolute;z-index:10;top:0;left:0;width:100%;display:flex;justify
 .contact{background:#a8322b;color:#f1eee7}.contact .section-head{border-color:rgba(255,255,255,.35)}.contact h2{max-width:900px}.contact-row{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-top:50px}.contact-copy{font-size:13px;line-height:1.8;max-width:380px}.contact-links{display:flex;gap:24px;flex-wrap:wrap}.contact-links a{font:500 22px var(--display);text-transform:uppercase;border-bottom:1px solid rgba(255,255,255,.55);padding-bottom:5px}
 footer{padding:25px 5vw;display:flex;justify-content:space-between;color:#88847c;font-size:10px;letter-spacing:.12em;text-transform:uppercase}
 @media(max-width:700px){header{padding:20px 6vw;align-items:flex-start}nav{gap:12px;flex-wrap:wrap;justify-content:flex-end;max-width:62%;font-size:9px}.brand{font-size:19px}.hero{min-height:690px}.hero-photo{background-position:56% center}.hero-content{padding:0 6vw 6vh}.hero-title{font-size:clamp(65px,17vw,120px);white-space:normal;line-height:.86}.hero-bottom{align-items:flex-start;flex-direction:column}.scroll{display:none}.section{padding:75px 6vw}.section-head{margin-bottom:28px}.intro,.about-grid{grid-template-columns:1fr;gap:28px}.intro .side-note{max-width:none}.service-list{grid-template-columns:1fr}.service:nth-child(odd){margin-right:0}.work-grid{grid-template-columns:1fr}.work-card{min-height:260px}.contact-row{align-items:flex-start;flex-direction:column}.contact-links{gap:18px}footer{padding:22px 6vw;gap:20px;flex-wrap:wrap}}
+
+.commercial-head{margin-top:76px;padding-top:34px;border-top:1px solid var(--line)}
+.commercial-grid{margin-top:26px}
+.sticker-head{margin-top:76px;padding-top:34px;border-top:1px solid var(--line)}
+.sticker-grid{margin-top:26px}
 </style>
 </head>
 <body>
@@ -58,8 +63,56 @@ footer{padding:25px 5vw;display:flex;justify-content:space-between;color:#88847c
 </section>
 <section class="section" id="works">
 <div class="section-head"><h2>Работы</h2><span class="index">01 / Избранное</span></div>
-<div class="gallery-grid" id="portfolio-grid"></div>
 
+<div class="section-head"><h2>Генерация изображений</h2><span class="index">Нейросети · Персонажи · Визуальные истории</span></div>
+<div class="gallery-grid">
+<a class="gallery-card" href="images/01-6568.png" target="_blank" rel="noopener noreferrer"><div class="gallery-image"><img src="images/01-6568.png" alt="Чужой сценарий / Свой сценарий" loading="lazy"></div><div class="gallery-caption"><span>Визуальная концепция</span><h3>Чужой сценарий / Свой сценарий</h3><p>Генеративный визуал и история о собственном выборе</p></div><span class="gallery-arrow">↗</span></a>
+<a class="gallery-card" href="images/02-6569.png" target="_blank" rel="noopener noreferrer"><div class="gallery-image"><img src="images/02-6569.png" alt="Свой выбор" loading="lazy"></div><div class="gallery-caption"><span>Визуальный сторителлинг</span><h3>Свой выбор</h3><p>Серия образов, объединённых общей идеей</p></div><span class="gallery-arrow">↗</span></a>
+<a class="gallery-card" href="images/04-6221.png" target="_blank" rel="noopener noreferrer"><div class="gallery-image"><img src="images/04-6221.png" alt="Игровой вечер" loading="lazy"></div><div class="gallery-caption"><span>Генерация изображений</span><h3>Игровой вечер</h3><p>Персонажная сцена с атмосферой домашнего вечера</p></div><span class="gallery-arrow">↗</span></a>
+<a class="gallery-card" href="images/05-6216.png" target="_blank" rel="noopener noreferrer"><div class="gallery-image"><img src="images/05-6216.png" alt="Городской портрет" loading="lazy"></div><div class="gallery-caption"><span>Генерация изображений</span><h3>Городской портрет</h3><p>Образ персонажа, свет и настроение городской среды</p></div><span class="gallery-arrow">↗</span></a>
+<a class="gallery-card" href="images/07-6153.png" target="_blank" rel="noopener noreferrer"><div class="gallery-image"><img src="images/07-6153.png" alt="Парный портрет" loading="lazy"></div><div class="gallery-caption"><span>Генерация изображений</span><h3>Парный портрет</h3><p>Персонажная генерация и эмоциональная сцена</p></div><span class="gallery-arrow">↗</span></a>
+<a class="gallery-card" href="images/08-6123.png" target="_blank" rel="noopener noreferrer"><div class="gallery-image"><img src="images/08-6123.png" alt="Музыкальная студия" loading="lazy"></div><div class="gallery-caption"><span>Аниме-стилизация</span><h3>Музыкальная студия</h3><p>Иллюстрация творческого процесса и музыкальной атмосферы</p></div><span class="gallery-arrow">↗</span></a>
+<a class="gallery-card" href="images/11-5766.png" target="_blank" rel="noopener noreferrer"><div class="gallery-image"><img src="images/11-5766.png" alt="Ночная история" loading="lazy"></div><div class="gallery-caption"><span>Визуальная история</span><h3>Ночная история</h3><p>Сказочная сцена с замком, луной и фантастическим настроением</p></div><span class="gallery-arrow">↗</span></a>
+<a class="gallery-card" href="images/18-3905.jpg" target="_blank" rel="noopener noreferrer"><div class="gallery-image"><img src="images/18-3905.jpg" alt="Праздничный портрет" loading="lazy"></div><div class="gallery-caption"><span>Аниме-стилизация</span><h3>Праздничный портрет</h3><p>Персонажная иллюстрация для особенного повода</p></div><span class="gallery-arrow">↗</span></a>
+<a class="gallery-card" href="images/19-3901.jpg" target="_blank" rel="noopener noreferrer"><div class="gallery-image"><img src="images/19-3901.jpg" alt="Праздничная история" loading="lazy"></div><div class="gallery-caption"><span>Генерация изображений</span><h3>Праздничная история</h3><p>Сюжетный образ с мягкой праздничной атмосферой</p></div><span class="gallery-arrow">↗</span></a>
+</div>
+
+<div class="section-head"><h2>Фотосессии и цветокоррекция</h2><span class="index">Реальные кадры · Свет · Цвет</span></div>
+<div class="gallery-grid">
+<a class="gallery-card" href="images/12-5765.png" target="_blank" rel="noopener noreferrer"><div class="gallery-image"><img src="images/12-5765.png" alt="Тёплый момент" loading="lazy"></div><div class="gallery-caption"><span>Семейная фотосессия</span><h3>Тёплый момент</h3><p>Обработка реального фотокадра: свет, тон и тёплая атмосфера без изменения внешности</p></div><span class="gallery-arrow">↗</span></a>
+<a class="gallery-card" href="images/16-4558.webp" target="_blank" rel="noopener noreferrer"><div class="gallery-image"><img src="images/16-4558.webp" alt="Образы в чёрном" loading="lazy"></div><div class="gallery-caption"><span>Фотосъёмка</span><h3>Образы в чёрном</h3><p>Групповой кадр с акцентом на образы и композицию</p></div><span class="gallery-arrow">↗</span></a>
+</div>
+
+<div class="section-head"><h2>Стикеры, наклейки и картинки по вашему запросу</h2><span class="index">Персонажи · Эмоции · Персональные наборы</span></div>
+<div class="gallery-grid sticker-grid">
+<a class="gallery-card" href="images/stickers/sticker-pack-01-yuka-and-friends.png" target="_blank" rel="noopener noreferrer"><div class="gallery-image"><img src="images/stickers/sticker-pack-01-yuka-and-friends.png" alt="Панч и компания" loading="lazy"></div><div class="gallery-caption"><span>Персонажи и близкие</span><h3>Панч и компания</h3><p>Персональные стикеры с героями, парными сценами и повседневными моментами</p></div><span class="gallery-arrow">↗</span></a>
+<a class="gallery-card" href="images/stickers/sticker-pack-02-yuka-reactions.png" target="_blank" rel="noopener noreferrer"><div class="gallery-image"><img src="images/stickers/sticker-pack-02-yuka-reactions.png" alt="Эмоции без фильтра" loading="lazy"></div><div class="gallery-caption"><span>Авторский стикерпак</span><h3>Эмоции без фильтра</h3><p>Реакции, настроение и характер в одном наборе</p></div><span class="gallery-arrow">↗</span></a>
+<a class="gallery-card" href="images/stickers/sticker-pack-03-mood-and-daily-life.png" target="_blank" rel="noopener noreferrer"><div class="gallery-image"><img src="images/stickers/sticker-pack-03-mood-and-daily-life.png" alt="Маленькие привычки" loading="lazy"></div><div class="gallery-caption"><span>Стикеры на каждый день</span><h3>Маленькие привычки</h3><p>Повседневные ситуации, жесты и любимые занятия</p></div><span class="gallery-arrow">↗</span></a>
+<a class="gallery-card" href="images/stickers/sticker-pack-04-emotions-and-reactions.png" target="_blank" rel="noopener noreferrer"><div class="gallery-image"><img src="images/stickers/sticker-pack-04-emotions-and-reactions.png" alt="Настроение в картинках" loading="lazy"></div><div class="gallery-caption"><span>Персональные наклейки</span><h3>Настроение в картинках</h3><p>Набор выразительных реакций для переписок и соцсетей</p></div><span class="gallery-arrow">↗</span></a>
+</div>
+
+<div class="section-head"><h2>Визуал для бизнеса</h2><span class="index">Реклама · Афиши · Товары · Бренды</span></div>
+<div class="gallery-grid commercial-grid">
+<a class="gallery-card" href="images/09-6121.png" target="_blank" rel="noopener noreferrer"><div class="gallery-image"><img src="images/09-6121.png" alt="PUNCH / Концепт худи" loading="lazy"></div><div class="gallery-caption"><span>Дизайн одежды</span><h3>PUNCH / Концепт худи</h3><p>Визуализация изделия и фирменного принта</p></div><span class="gallery-arrow">↗</span></a>
+<a class="gallery-card" href="images/10-6099.png" target="_blank" rel="noopener noreferrer"><div class="gallery-image"><img src="images/10-6099.png" alt="Топ услуг недели" loading="lazy"></div><div class="gallery-caption"><span>Реклама салона</span><h3>Топ услуг недели</h3><p>Рекламный визуал и подборка услуг для «ЦирюльникЪ»</p></div><span class="gallery-arrow">↗</span></a>
+<a class="gallery-card" href="images/13-5640.png" target="_blank" rel="noopener noreferrer"><div class="gallery-image"><img src="images/13-5640.png" alt="Театральный билет" loading="lazy"></div><div class="gallery-caption"><span>Театральная реклама</span><h3>Приглашение в театр</h3><p>Дизайн рекламного носителя и анонс мероприятия</p></div><span class="gallery-arrow">↗</span></a>
+<a class="gallery-card" href="images/14-5622.jpg" target="_blank" rel="noopener noreferrer"><div class="gallery-image"><img src="images/14-5622.jpg" alt="Театр Взгляд" loading="lazy"></div><div class="gallery-caption"><span>Театральная афиша</span><h3>Театр «Взгляд»</h3><p>Промо-постер и визуальная подача театрального проекта</p></div><span class="gallery-arrow">↗</span></a>
+<a class="gallery-card" href="images/15-5616.jpg" target="_blank" rel="noopener noreferrer"><div class="gallery-image"><img src="images/15-5616.jpg" alt="Театральный образ" loading="lazy"></div><div class="gallery-caption"><span>Реклама спектакля</span><h3>Театральный образ</h3><p>Сценический кадр для продвижения постановки</p></div><span class="gallery-arrow">↗</span></a>
+<a class="gallery-card" href="images/20-commercial-sneakers.png" target="_blank" rel="noopener noreferrer"><div class="gallery-image"><img src="images/20-commercial-sneakers.png" alt="Кроссовки" loading="lazy"></div><div class="gallery-caption"><span>Предметная визуализация</span><h3>Кроссовки / Рекламная концепция</h3><p>Презентация товара и его деталей</p></div><span class="gallery-arrow">↗</span></a>
+<a class="gallery-card" href="images/21-commercial-puffer-model.png" target="_blank" rel="noopener noreferrer"><div class="gallery-image"><img src="images/21-commercial-puffer-model.png" alt="Пуховик на модели" loading="lazy"></div><div class="gallery-caption"><span>Fashion-визуализация</span><h3>Пуховик / Образ на модели</h3><p>Визуализация одежды в готовом образе</p></div><span class="gallery-arrow">↗</span></a>
+<a class="gallery-card" href="images/22-commercial-puffer-ad.png" target="_blank" rel="noopener noreferrer"><div class="gallery-image"><img src="images/22-commercial-puffer-ad.png" alt="Рекламная карточка пуховика" loading="lazy"></div><div class="gallery-caption"><span>Коммерческий дизайн</span><h3>Пуховик / Рекламная карточка</h3><p>Подача характеристик, материалов и деталей товара</p></div><span class="gallery-arrow">↗</span></a>
+<a class="gallery-card" href="images/23-commercial-backpack.png" target="_blank" rel="noopener noreferrer"><div class="gallery-image"><img src="images/23-commercial-backpack.png" alt="Рюкзак" loading="lazy"></div><div class="gallery-caption"><span>Предметная визуализация</span><h3>Рюкзак / Коммерческий визуал</h3><p>Дизайн и презентация аксессуара</p></div><span class="gallery-arrow">↗</span></a>
+<a class="gallery-card" href="images/24-commercial-fashion-set.png" target="_blank" rel="noopener noreferrer"><div class="gallery-image"><img src="images/24-commercial-fashion-set.png" alt="Подбор образов для маркетплейса" loading="lazy"></div><div class="gallery-caption"><span>Fashion-контент</span><h3>Готовые образы / Тренд</h3><p>Визуализация комплектов одежды для маркетплейса</p></div><span class="gallery-arrow">↗</span></a>
+</div>
+
+<div class="section-head"><h2>Видео и Reels</h2><span class="index">Съёмка · Монтаж · Процесс</span></div>
+<div class="gallery-grid">
+<a class="gallery-card" href="images/17-4013.png" target="_blank" rel="noopener noreferrer"><div class="gallery-image"><img src="images/17-4013.png" alt="За кадром" loading="lazy"></div><div class="gallery-caption"><span>Съёмочный процесс</span><h3>За кадром</h3><p>Рабочий кадр со съёмочной площадки и процесс создания видео</p></div><span class="gallery-arrow">↗</span></a>
+</div>
+
+<div class="section-head"><h2>Создание сайтов</h2><span class="index">Веб-дизайн · Структура · Разработка</span></div>
+<p class="side-note">Сайт YUKA PUNCH — самостоятельный проект этого направления. Новые веб-работы будут добавляться сюда по мере появления.</p>
+</section>
 <section class="section services" id="services">
 <div class="section-head"><h2>Услуги</h2><span class="index">02 / Что я делаю</span></div>
 <div class="service-list">
@@ -79,25 +132,4 @@ footer{padding:25px 5vw;display:flex;justify-content:space-between;color:#88847c
 </section>
 </main>
 <footer><span>© YUKA PUNCH · 2026</span><span>Создано с характером</span></footer>
-
-<style>
-.gallery-card video{width:100%;height:100%;object-fit:cover;display:block;background:#090909}
-.gallery-card .gallery-image{overflow:hidden}
-</style>
-<script>
-(async function(){
- const grid=document.getElementById('portfolio-grid'); if(!grid)return;
- try{
-  const r=await fetch('content/works.json',{cache:'no-store'}); const data=await r.json();
-  grid.innerHTML=(data.works||[]).map(w=>{
-   const media=w.type==='video'
-    ? `<video controls preload="none" poster="${w.image||''}"><source src="${w.video||''}" type="video/mp4"></video>`
-    : `<img src="${w.image||''}" alt="${w.title||'Работа'}" loading="lazy">`;
-   const href=w.type==='video'?(w.video||'#'):(w.image||'#');
-   return `<a class="gallery-card" href="${href}" ${w.type==='video'?'':'target="_blank" rel="noopener noreferrer"'}><div class="gallery-image">${media}</div><div class="gallery-caption"><span>${w.category||''}</span><h3>${w.title||''}</h3><p>${w.description||''}</p></div><span class="gallery-arrow">↗</span></a>`;
-  }).join('');
- }catch(e){grid.innerHTML='<p>Галерея временно недоступна.</p>';}
-})();
-</script>
-
 </body></html>
