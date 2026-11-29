@@ -1,0 +1,156 @@
+{
+  "works": [
+    {
+      "title": "Чужой сценарий / Свой сценарий",
+      "category": "Визуальная концепция",
+      "description": "Генерация и визуальный сторителлинг",
+      "type": "image",
+      "image": "images/01-6568.png",
+      "video": ""
+    },
+    {
+      "title": "Авторский набор стикеров",
+      "category": "Стикеры и персонажи",
+      "description": "Персонажная графика",
+      "type": "image",
+      "image": "images/02-6569.png",
+      "video": ""
+    },
+    {
+      "title": "Персонажная иллюстрация",
+      "category": "Стикеры и персонажи",
+      "description": "Стилизованный цифровой персонаж",
+      "type": "image",
+      "image": "images/03-6495.png",
+      "video": ""
+    },
+    {
+      "title": "Игровой вечер",
+      "category": "Генерация изображений",
+      "description": "Сценарный визуал с персонажами",
+      "type": "image",
+      "image": "images/04-6221.png",
+      "video": ""
+    },
+    {
+      "title": "Городской портрет",
+      "category": "Генерация изображений",
+      "description": "Персонажный образ и атмосфера",
+      "type": "image",
+      "image": "images/05-6216.png",
+      "video": ""
+    },
+    {
+      "title": "PUNCH / Концепт худи",
+      "category": "Дизайн одежды",
+      "description": "Визуализация одежды и принта",
+      "type": "image",
+      "image": "images/06-6203.jpg",
+      "video": ""
+    },
+    {
+      "title": "Парный портрет",
+      "category": "Генерация изображений",
+      "description": "Персонажная генерация",
+      "type": "image",
+      "image": "images/07-6153.png",
+      "video": ""
+    },
+    {
+      "title": "Музыкальная студия",
+      "category": "Иллюстрация",
+      "description": "Аниме-стилизация персонажа",
+      "type": "image",
+      "image": "images/08-6123.png",
+      "video": ""
+    },
+    {
+      "title": "I was born to create",
+      "category": "Дизайн одежды",
+      "description": "Концепт одежды и фирменной графики",
+      "type": "image",
+      "image": "images/09-6121.png",
+      "video": ""
+    },
+    {
+      "title": "Топ услуг недели",
+      "category": "Коммерческий дизайн",
+      "description": "Рекламный визуал для салона красоты",
+      "type": "image",
+      "image": "images/10-6099.png",
+      "video": ""
+    },
+    {
+      "title": "Ночная история",
+      "category": "Визуальный сторителлинг",
+      "description": "Атмосферная семейная сцена",
+      "type": "image",
+      "image": "images/11-5766.png",
+      "video": ""
+    },
+    {
+      "title": "Тёплый момент",
+      "category": "Визуальный сторителлинг",
+      "description": "Эмоциональный портрет",
+      "type": "image",
+      "image": "images/12-5765.png",
+      "video": ""
+    },
+    {
+      "title": "Билет в театр",
+      "category": "Театральный дизайн",
+      "description": "Дизайн билета и рекламного носителя",
+      "type": "image",
+      "image": "images/13-5640.png",
+      "video": ""
+    },
+    {
+      "title": "Театр «Взгляд»",
+      "category": "Театральный дизайн",
+      "description": "Промо-постер театра",
+      "type": "image",
+      "image": "images/14-5622.jpg",
+      "video": ""
+    },
+    {
+      "title": "Театральный образ",
+      "category": "Театральный визуал",
+      "description": "Персонажи и сценическая атмосфера",
+      "type": "image",
+      "image": "images/15-5616.jpg",
+      "video": ""
+    },
+    {
+      "title": "Street-style",
+      "category": "Стилизация образов",
+      "description": "Подбор и визуализация образов",
+      "type": "image",
+      "image": "images/16-4558.webp",
+      "video": ""
+    },
+    {
+      "title": "За кадром",
+      "category": "Видеопроизводство",
+      "description": "Визуализация съёмочного процесса",
+      "type": "image",
+      "image": "images/17-4013.png",
+      "video": ""
+    },
+    {
+      "title": "Праздничный портрет",
+      "category": "Иллюстрация",
+      "description": "Аниме-стилизация",
+      "type": "image",
+      "image": "images/18-3905.jpg",
+      "video": ""
+    },
+    {
+      "title": "Праздничная история",
+      "category": "Иллюстрация",
+      "description": "Персонажная генерация",
+      "type": "image",
+      "image": "images/19-3901.jpg",
+      "video": ""
+    }
+  ]
+}

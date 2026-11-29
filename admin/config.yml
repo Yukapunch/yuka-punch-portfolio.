@@ -1,0 +1,26 @@
+backend:
+  name: git-gateway
+  branch: main
+media_folder: "uploads"
+public_folder: "/uploads"
+locale: "ru"
+collections:
+  - name: "portfolio"
+    label: "Портфолио"
+    files:
+      - name: "works"
+        label: "Работы"
+        file: "content/works.json"
+        format: "json"
+        fields:
+          - label: "Работы и видео"
+            name: "works"
+            widget: "list"
+            summary: "{{fields.title}} — {{fields.category}}"
+            fields:
+              - {label: "Название", name: "title", widget: "string"}
+              - {label: "Категория", name: "category", widget: "string"}
+              - {label: "Описание", name: "description", widget: "text", required: false}
+              - {label: "Тип", name: "type", widget: "select", options: ["image", "video"], default: "image"}
+              - {label: "Изображение или обложка", name: "image", widget: "image", required: false}
+              - {label: "Видео MP4", name: "video", widget: "file", required: false}
