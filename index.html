@@ -33,4 +33,5 @@ openBtn.addEventListener('click',e=>{e.preventDefault();overlay.classList.add('o
 closeBtn.addEventListener('click',()=>{overlay.classList.remove('open');const v=overlay.querySelector('video');v.pause()});
 overlay.addEventListener('click',e=>{if(e.target===overlay){overlay.classList.remove('open');overlay.querySelector('video').pause()}});
 const sections=[...document.querySelectorAll('main section[id]')],links=[...document.querySelectorAll('.side-nav a')];window.addEventListener('scroll',()=>{let current='';sections.forEach(s=>{if(window.scrollY>=s.offsetTop-180)current=s.id});links.forEach(a=>a.classList.toggle('active',a.getAttribute('href').endsWith('#'+current)))},{passive:true});
-</script><footer><span>YUKA PUNCH · 2026</span><a href="tel:+79996919979">+7 999 691-99-79</a><span>От первого наброска до готового визуального решения</span></footer><script src="rec.js"></script></body></html>
+</script><footer><span>YUKA PUNCH · 2026</span><a href="tel:+79996919979">+7 999 691-99-79</a><span>От первого наброска до готового визуального решения</span></footer><script src="rec.js"></script><script src="punch-click.js" defer></script>
+</body></html>
